@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моё портфолио | Веб-разработка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   
+<header>
+    <nav class="navbar">
+        <div class="logo">PORTFOLIO<span>.</span></div>
+
+        <button class="theme-button" onclick="toggleTheme()">
+            ☀ Сменить тему
+        </button>
+
+        <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#works">Мои работы</a></li>
+            <li><a href="#learning">Учебные работы</a></li>
+            <li><a href="#design">UX/UI</a></li>
+            <li><a href="#code-learning">HTML и CSS</a></li>
+            <li><a href="#skills">Навыки</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+
+        
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="subtitle">УЧЕБНОЕ ПОРТФОЛИО</p>
+
+        <h1>Привет! Я <span>Мирас</span></h1>
+
+        <h2>Будущий специалист в области веб-разработки</h2>
+
+        <p>
+            Добро пожаловать в моё портфолио! Здесь представлены мои
+            учебные проекты, практические задания и результаты изучения
+            HTML, CSS, JavaScript, UX/UI и 3D-моделирования.
+        </p>
+
+        <a href="#works" class="main-button">Посмотреть работы</a>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <p class="subtitle">ЗНАКОМСТВО</p>
+    <h2>Обо мне</h2>
+
+    <p>
+        Меня зовут Нақыпбек Мирас.Моя специализация — веб-разработка и проектирование пользовательских интерфейсов (UX/UI).
+        В процессе обучения осваиваю HTML, CSS, JavaScript, Figma и Blender.
+    </p>
+
+    <p>
+        Цель моего портфолио — показать приобретённые знания,
+        выполненные учебные задания, практические навыки и результаты
+        моей работы.
+    </p>
+</section>
+
+
+        <section id="works" class="section">
+            <p class="subtitle">МОИ РЕЗУЛЬТАТЫ</p>
+            <h2>Мои работы</h2>
+<input
+    type="text"
+    id="projectSearch"
+    placeholder="🔍 Поиск проектов..."
+    oninput="searchProjects()"
+>
+<p>Всего проектов: <span id="projectCount">3</span></p>
+            <div class="cards">
+               <article class="project-card">
+    <img src="pcguide-cover.png"
+         alt="PC Guide — компьютер и безопасность"
+         style="width:100%; height:180px; object-fit:cover; border-radius:12px;">
+
+    <h3>PC Guide</h3>
+    <p>
+    Разработал учебный сайт с материалами о компьютерных
+    компонентах, диагностике неисправностей и правилах
+    безопасной работы с компьютером.
+</p>
+    <span>HTML • CSS • JavaScript</span>
+    <br><br>
+    <a href="PC Guide — Компьютер и безопасность.html" target="_blank">
+        Открыть проект →
+    </a>
+</article>             
+
+   <article class="project-card">
+    <img src="cinemax-cover.png"
+         alt="CinemaX — сайт кинотеатра"
+         style="width:100%; height:180px; object-fit:cover; border-radius:12px;">
+
+    <h3>CinemaX</h3>
+   <p>
+    Создал интерактивный прототип кинотеатра в Figma:
+    разработал интерфейс каталога фильмов, выбор сеансов,
+    мест и экран подтверждения покупки.
+</p>
+    <span>Figma • UX/UI</span>
+
+    <a href="https://www.figma.com/proto/GEtpZvbd0Z8u6OUAJwiczK/cinemaX-%D1%81%D0%B0%D0%B9%D1%82-%D0%BA%D0%B8%D0%BD%D0%BE%D1%82%D0%B5%D0%B0%D1%82%D1%80%D0%B0?node-id=7-2&p=f&t=nNj6Quo45yqvc5eh-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=7%3A2"
+       target="_blank">
+       Открыть проект →
+    </a>
+</article>             
+
+  <article class="project-card">
+    <img src="Снимок экрана 2026-12-09 085614.png"
+         alt="3D-проект Blender"
+         style="width:100%; height:180px; object-fit:cover; border-radius:12px;">
+
+    <h3>Modern Villa</h3>
+   <p>
+    Создал 3D-модель современной виллы с бассейном:
+    смоделировал основные части здания, окна и элементы
+    окружающего пространства в Blender.
+</p>
+    <span>Blender • 3D Modeling</span>
+    <br><br>
+    <a href="мирасссссс.blend" download>
+        Скачать 3D-проект →
+    </a>
+</article>
+            </div>
+        </section>
+
+<section id="learning">
+    <h2>Мои учебные работы</h2>
+    <p class="section-description">
+        Здесь собраны практические работы, выполненные во время изучения веб-разработки и компьютерных технологий.
+    </p>
+
+   <div class="project-card">
+    <h3>Компьютерная безопасность</h3>
+    <p>
+        Изучил правила охраны труда и электробезопасности,
+        требования к организации рабочего места и способы
+        защиты компьютера от угроз.
+    </p>
+    <p><strong>Результат работы:</strong></p>
+    <ul>
+        <li>Изучены правила безопасной работы за компьютером.</li>
+        <li>Рассмотрены требования к рабочему месту.</li>
+        <li>Составлены рекомендации по защите компьютера.</li>
+    </ul>
+</div>
+       
+<div class="project-card">
+    <h3>Диагностика компьютера</h3>
+    <p>
+        Изучил системные инструменты Windows для проверки
+        характеристик компьютера, состояния оборудования,
+        драйверов и установленных программ.
+    </p>
+    <p><strong>Результат работы:</strong></p>
+    <ul>
+        <li>msinfo32 — просмотр сведений о системе.</li>
+        <li>dxdiag — проверка информации о компонентах и драйверах.</li>
+        <li>Диспетчер устройств — просмотр состояния оборудования.</li>
+        <li>Изучены способы поиска и устранения распространённых проблем.</li>
+    </ul>
+</div>
+       
+
+<div class="project-card">
+    <h3>JavaScript — электронный журнал</h3>
+    <p>
+        Разработал электронный журнал студентов.
+        Реализовал добавление и удаление студентов,
+        изменение оценок, поиск, сортировку,
+        статистику и сохранение данных в LocalStorage.
+    </p>
+</div>
+
+<div class="project-card">
+    <h3>Операционные системы и ПО</h3>
+    <p>
+        Изучил назначение операционной системы Windows,
+        работу с файлами и папками, установку программ
+        и основные системные настройки.
+    </p>
+</div>
+
+<div class="project-card">
+    <h3>Информационная безопасность</h3>
+    <p>
+        Изучил способы защиты личной информации,
+        надёжные пароли, антивирусную защиту,
+        безопасное использование интернета
+        и правила работы с данными.
+    </p>
+</div>
+</div>
+</section> 
+
+<section id="design">
+    <h2>Принципы UX/UI-дизайна</h2>
+
+    <div class="projects">
+        <div class="project-card">
+            <h3>1. Простота</h3>
+            <p>Интерфейс не перегружен лишними элементами. На сайте используются понятные заголовки и короткие описания.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>2. Единообразие</h3>
+            <p>Все карточки, кнопки и разделы используют общую цветовую палитру и стиль оформления.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>3. Обратная связь</h3>
+            <p>При переключении темы пользователь сразу видит изменение оформления сайта.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>4. Удобная навигация</h3>
+            <p>Меню помогает быстро переходить между разделами портфолио.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>5. Адаптивность</h3>
+            <p>Сетка карточек перестраивается под ширину экрана, поэтому сайт удобно просматривать на телефоне.</p>
+        </div>
+    </div>
+</section>
+
+<section id="code-learning">
+    <h2>Изученные технологии HTML и CSS</h2>
+
+    <h3>HTML — структура сайта</h3>
+    <div class="projects">
+        <div class="project-card">
+            <h3>&lt;h1&gt; — главный заголовок</h3>
+            <p>Используется для основного названия страницы.</p>
+        </div>
+        <div class="project-card">
+            <h3>&lt;p&gt; — абзац</h3>
+            <p>Добавляет текстовые описания.</p>
+        </div>
+        <div class="project-card">
+            <h3>&lt;div&gt; — контейнер</h3>
+            <p>Объединяет элементы в группы.</p>
+        </div>
+        <div class="project-card">
+            <h3>&lt;section&gt; — раздел</h3>
+            <p>Разделяет страницу на смысловые части.</p>
+        </div>
+        <div class="project-card">
+            <h3>&lt;a&gt; — ссылка</h3>
+            <p>Создаёт переходы между разделами.</p>
+        </div>
+        <div class="project-card">
+            <h3>&lt;button&gt; — кнопка</h3>
+            <p>Запускает действия, например смену темы.</p>
+        </div>
+        <div class="project-card">
+            <h3>&lt;input&gt; — поле ввода</h3>
+            <p>Позволяет вводить текст для поиска.</p>
+        </div>
+        <div class="project-card">
+            <h3>&lt;nav&gt; — навигация</h3>
+            <p>Содержит меню сайта.</p>
+        </div>
+        <div class="project-card">
+            <h3>&lt;header&gt; — шапка</h3>
+            <p>Содержит верхнюю часть страницы.</p>
+        </div>
+        <div class="project-card">
+            <h3>&lt;footer&gt; — подвал</h3>
+            <p>Содержит информацию об авторе и проекте.</p>
+        </div>
+    </div>
+
+    <h3>CSS — оформление сайта</h3>
+    <div class="projects">
+        <div class="project-card">
+            <h3>color</h3>
+            <p>Задаёт цвет текста.</p>
+        </div>
+        <div class="project-card">
+            <h3>background</h3>
+            <p>Задаёт фон элементов.</p>
+        </div>
+        <div class="project-card">
+            <h3>padding</h3>
+            <p>Добавляет внутренние отступы.</p>
+        </div>
+        <div class="project-card">
+            <h3>margin</h3>
+            <p>Задаёт внешние отступы.</p>
+        </div>
+        <div class="project-card">
+            <h3>border</h3>
+            <p>Добавляет границу.</p>
+        </div>
+        <div class="project-card">
+            <h3>border-radius</h3>
+            <p>Скругляет углы карточек.</p>
+        </div>
+        <div class="project-card">
+            <h3>font-size</h3>
+            <p>Устанавливает размер текста.</p>
+        </div>
+        <div class="project-card">
+            <h3>display</h3>
+            <p>Определяет способ отображения элементов.</p>
+        </div>
+        <div class="project-card">
+            <h3>grid-template-columns</h3>
+            <p>Настраивает колонки сетки карточек.</p>
+        </div>
+        <div class="project-card">
+            <h3>transition</h3>
+            <p>Добавляет плавность анимации.</p>
+        </div>
+    </div>
+</section>
+
+        <section id="skills" class="section">
+            <p class="subtitle">МОЁ ОБУЧЕНИЕ</p>
+            <h2>Навыки</h2>
+
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Figma</span>
+                <span>UX/UI</span>
+                <span>Blender</span>
+            </div>
+        </section>
+
+       
+<section id="contacts" class="section">
+    <p class="subtitle">СВЯЗЬ</p>
+    <h2>Контакты</h2>
+ <p>
+    Если у вас есть вопросы о моих учебных проектах
+    или вы хотите оставить отзыв, воспользуйтесь
+    формой обратной связи.
+</p>
+    <form id="contactForm">
+        <label for="visitorName">Ваше имя</label>
+        <input type="text" id="visitorName" placeholder="Введите имя" required>
+
+        <label for="visitorEmail">Электронная почта</label>
+        <input type="email" id="visitorEmail" placeholder="Введите email" required>
+
+        <label for="visitorMessage">Сообщение</label>
+        <textarea id="visitorMessage" placeholder="Введите сообщение" required></textarea>
+
+        <button type="submit">Отправить сообщение</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+
+    </main>
+
+    <footer>
+        <p>Нақыпбек Мирас | Группа WD-2-135 | 2026</p>
+        <p>Учебный проект — личное портфолио</p>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
