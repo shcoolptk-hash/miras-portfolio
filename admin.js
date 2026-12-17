@@ -156,7 +156,6 @@ document.body.style.display = "block";
     loadMessages();
 }
 
-checkAdminSession();
 const newPasswordForm = document.getElementById("newPasswordForm");
 
 async function checkRecoveryLink() {
@@ -196,4 +195,12 @@ newPasswordForm.addEventListener("submit", async function(event) {
     loginForm.style.display = "flex";
 });
 
-checkRecoveryLink();
+async function initializeAdminPage() {
+    if (window.location.hash.includes("type=recovery")) {
+        await checkRecoveryLink();
+    } else {
+        await checkAdminSession();
+    }
+}
+
+initializeAdminPage();
