@@ -1,4 +1,5 @@
 
+
 function toggleTheme() {
     document.body.classList.toggle("light-theme");
 }
@@ -8,16 +9,42 @@ function searchProjects() {
     let projects = document.querySelectorAll(".project-card");
 
     projects.forEach(function(project) {
-        let name = project.querySelector("h3").textContent.toLowerCase();
+        let content = project.textContent.toLowerCase();
 
-        if (name.includes(input)) {
-            project.style.display = "block";
+        if (content.includes(input)) {
+            project.style.display = "";
         } else {
             project.style.display = "none";
         }
     });
+
+    countProjectsVisible();
 }
 
+function countProjectsVisible() {
+    let projects = document.querySelectorAll(".project-card");
+    let visible = 0;
+
+    projects.forEach(function(project) {
+        if (project.style.display !== "none") {
+            visible++;
+        }
+    });
+
+    document.getElementById("projectCount").textContent = visible;
+}
+function countProjectsVisible() {
+    let projects = document.querySelectorAll(".project-card");
+    let visible = 0;
+
+    projects.forEach(function(project) {
+        if (project.style.display !== "none") {
+            visible++;
+        }
+    });
+
+    document.getElementById("projectCount").textContent = visible;
+}
 function countProjects() {
     let projects = document.querySelectorAll(".project-card").length;
     document.getElementById("projectCount").textContent = projects;

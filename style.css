@@ -207,43 +207,42 @@ footer {
 }
 
 body.light-theme {
-    background: #f1f5f9;
-    color: #0f172a;
+    background: #123b46;
+    color: #e0f2f1;
 }
 
 body.light-theme header,
 body.light-theme footer {
-    background: #e2e8f0;
+    background: #0d303b;
 }
 
 body.light-theme .project-card {
-    background: white;
-    border-color: #cbd5e1;
+    background: #195568;
+    border-color: #287487;
 }
 
 body.light-theme .project-card p,
 body.light-theme .section > p:not(.subtitle) {
-    color: #334155;
+    color: #c3dfe0;
 }
 
 body.light-theme .hero {
-    background: linear-gradient(120deg, #e0f2fe, #bae6fd);
+    background: linear-gradient(120deg, #164653, #247c83);
 }
 
 body.light-theme .hero h2,
 body.light-theme .hero-content > p:not(.subtitle) {
-    color: #334155;
+    color: #e0f2f1;
 }
 
 body.light-theme .navbar a {
-    color: #0f172a;
+    color: #e0f2f1;
 }
 
 body.light-theme .skills span {
-    background: #dbeafe;
-    color: #075985;
+    background: #247c83;
+    color: #ffffff;
 }
-
 #learning {
     padding: 80px 8%;
     background: #0b192b;
@@ -628,4 +627,11 @@ button:hover,
         width: 100%;
     }
 
+}
+.project-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
 }

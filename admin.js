@@ -156,6 +156,7 @@ document.body.style.display = "block";
     loadMessages();
 }
 
+
 const newPasswordForm = document.getElementById("newPasswordForm");
 
 async function checkRecoveryLink() {
