@@ -31,9 +31,7 @@ function countProjectsVisible() {
         }
     });
 
-    document.getElementById("projectCount").textContent = visible;
-}
-function countProjectsVisible() {
+  function countProjectsVisible() {
     let projects = document.querySelectorAll(".project-card");
     let visible = 0;
 
@@ -45,10 +43,8 @@ function countProjectsVisible() {
 
     document.getElementById("projectCount").textContent = visible;
 }
-function countProjects() {
-    let projects = document.querySelectorAll(".project-card").length;
-    document.getElementById("projectCount").textContent = projects;
-}
+
+countProjectsVisible();
 
 countProjectsVisible();
 
