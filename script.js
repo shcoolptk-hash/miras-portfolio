@@ -50,7 +50,7 @@ function countProjects() {
     document.getElementById("projectCount").textContent = projects;
 }
 
-countProjects();
+countProjectsVisible();
 
 const supabaseUrl = "https://unjgxddhodxirxqhxhwn.supabase.co";
 const supabaseKey ="sb_publishable_k9W4LvNQ9ww9MDRdpCs6eg_Fnetq46w";
