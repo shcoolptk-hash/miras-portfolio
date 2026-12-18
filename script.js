@@ -33,7 +33,10 @@ function countProjectsVisible() {
     document.getElementById("projectCount").textContent = visible;
 }
 
-countProjectsVisible();
+
+if (document.getElementById("projectCount")) {
+    countProjectsVisible();
+}
 
 const supabaseUrl = "https://unjgxddhodxirxqhxhwn.supabase.co";
 const supabaseKey = "sb_publishable_k9W4LvNQ9ww9MDRdpCs6eg_Fnetq46w";
@@ -43,36 +46,40 @@ const supabaseClient = window.supabase.createClient(
     supabaseKey
 );
 
-document.getElementById("contactForm").addEventListener("submit", async function(event) {
-    event.preventDefault();
+const contactForm = document.getElementById("contactForm");
 
-    const name = document.getElementById("visitorName").value.trim();
-    const email = document.getElementById("visitorEmail").value.trim();
-    const message = document.getElementById("visitorMessage").value.trim();
-    const output = document.getElementById("formMessage");
+if (contactForm) {
+    contactForm.addEventListener("submit", async function(event) {
+        event.preventDefault();
 
-    if (!name || !email || !message) {
-        output.textContent = "Заполните все поля!";
-        return;
-    }
+        const name = document.getElementById("visitorName").value.trim();
+        const email = document.getElementById("visitorEmail").value.trim();
+        const message = document.getElementById("visitorMessage").value.trim();
+        const output = document.getElementById("formMessage");
 
-    output.textContent = "Отправка сообщения...";
+        if (!name || !email || !message) {
+            output.textContent = "Заполните все поля!";
+            return;
+        }
 
-    const { error } = await supabaseClient
-        .from("messages")
-        .insert([{
-            name: name,
-            email: email,
-            message: message,
-            created_at: new Date().toISOString()
-        }]);
+        output.textContent = "Отправка сообщения...";
 
-    if (error) {
-        console.error("Ошибка отправки:", error);
-        output.textContent = "Не удалось отправить сообщение. Попробуйте позже.";
-        return;
-    }
+        const { error } = await supabaseClient
+            .from("messages")
+            .insert([{
+                name: name,
+                email: email,
+                message: message,
+                created_at: new Date().toISOString()
+            }]);
 
-    output.textContent = "Сообщение успешно отправлено!";
-    this.reset();
-});
+        if (error) {
+            console.error("Ошибка отправки:", error);
+            output.textContent = "Не удалось отправить сообщение. Попробуйте позже.";
+            return;
+        }
+
+        output.textContent = "Сообщение успешно отправлено!";
+        this.reset();
+    });
+}
