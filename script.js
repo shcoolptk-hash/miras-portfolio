@@ -1,5 +1,4 @@
 
-
 function toggleTheme() {
     document.body.classList.toggle("light-theme");
 }
@@ -31,25 +30,13 @@ function countProjectsVisible() {
         }
     });
 
-  function countProjectsVisible() {
-    let projects = document.querySelectorAll(".project-card");
-    let visible = 0;
-
-    projects.forEach(function(project) {
-        if (project.style.display !== "none") {
-            visible++;
-        }
-    });
-
     document.getElementById("projectCount").textContent = visible;
 }
 
 countProjectsVisible();
 
-countProjectsVisible();
-
 const supabaseUrl = "https://unjgxddhodxirxqhxhwn.supabase.co";
-const supabaseKey ="sb_publishable_k9W4LvNQ9ww9MDRdpCs6eg_Fnetq46w";
+const supabaseKey = "sb_publishable_k9W4LvNQ9ww9MDRdpCs6eg_Fnetq46w";
 
 const supabaseClient = window.supabase.createClient(
     supabaseUrl,
@@ -89,5 +76,3 @@ document.getElementById("contactForm").addEventListener("submit", async function
     output.textContent = "Сообщение успешно отправлено!";
     this.reset();
 });
-
-   
