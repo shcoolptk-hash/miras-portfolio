@@ -1120,16 +1120,6 @@ footer {
 <li>Проверить работу установленной системы.</li>
 </ol>
 
-<h4>Скриншот — Создание виртуальной машины</h4>
-<p>.</p>
-<h4>Скриншот — Настройка виртуальной машины</h4>
-<p>.</p>
-<h4>Скриншот — Подключение ISO</h4>
-<p>.</p>
-<h4>Скриншот — Процесс установки ОС</h4>
-<p>.</p>
-<h4>Скриншот — Запущенная установленная ОС</h4>
-<p>.</p>
 </div>
 </details>
 
@@ -1218,5 +1208,18 @@ footer {
 </footer>
 
 <script src="./PC Guide — Компьютер и безопасность_files/script.js"></script>
+<script>
+document.querySelectorAll('summary').forEach(el => {
+    el.innerHTML = el.innerHTML.replace(
+        /^Задания?\s+\d+(?:[–-]\d+)?\s*[—-]\s*/i, ''
+    );
+});
+
+document.querySelectorAll('h1, h2, h3').forEach(el => {
+    el.innerHTML = el.innerHTML.replace(
+        /^\s*\d{2}\/\d{2}(?:\/\d{4})?\s*[—-]\s*/, ''
+    );
+});
+</script>
 </body>
 </html>
